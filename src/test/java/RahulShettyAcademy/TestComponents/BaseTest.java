@@ -96,11 +96,11 @@ public class BaseTest {
     	TakesScreenshot ts = (TakesScreenshot)driver;
     	File sourceFile = ts.getScreenshotAs(OutputType.FILE);
     	String screenshotName = testAndProductName + "_" + UUID.randomUUID() + ".png";  //UUID - guarantees a practically unique filename.
-    	File destinationFile = new File("D:\\Automation\\Workspace1\\SeleniumAutomationFrameworkCICD\\Reports\\"+ screenshotName);
+    	File destinationFile = new File("D:\\Automation\\Workspace1\\SeleniumFrameworkDesign\\Reports\\"+ screenshotName);
     	FileUtils.copyFile(sourceFile, destinationFile);
 		
     	//ultimately returns the path where screenshot is stored in local system
-    	return "D:\\Automation\\Workspace1\\SeleniumAutomationFrameworkCICD\\Reports\\"+ screenshotName;
+    	return "D:\\Automation\\Workspace1\\SeleniumFrameworkDesign\\Reports\\"+ screenshotName;
     }
     
     

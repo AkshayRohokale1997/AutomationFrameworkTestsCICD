@@ -1,47 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-15T19:21:02 IST" name="Default suite" finished-at="2026-12-15T19:21:24 IST" duration-ms="22019">
+  <suite started-at="2026-12-15T21:28:54 IST" name="Default suite" finished-at="2026-12-15T21:31:04 IST" duration-ms="129556">
     <groups>
-      <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Cucumber.TestNGTestRunner@74f0ea28]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
-      </group> <!-- cucumber -->
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationTest.cuponErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" name="cuponErrorValidation" class="RahulShettyAcademy.Tests.ErrorValidationTest"/>
+        <method signature="ErrorValidationTest.loginErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" name="loginErrorValidation" class="RahulShettyAcademy.Tests.ErrorValidationTest"/>
+        <method signature="ErrorValidationTest.productErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" name="productErrorValidation" class="RahulShettyAcademy.Tests.ErrorValidationTest"/>
+      </group> <!-- ErrorHandling -->
     </groups>
-    <test started-at="2026-12-15T19:21:02 IST" name="Default test" finished-at="2026-12-15T19:21:24 IST" duration-ms="22019">
-      <class name="Cucumber.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Cucumber.TestNGTestRunner@74f0ea28]" started-at="2026-12-15T19:21:02 IST" name="setUpClass" finished-at="2026-12-15T19:21:02 IST" duration-ms="832" status="PASS">
+    <test started-at="2026-12-15T21:28:54 IST" name="Default test" finished-at="2026-12-15T21:31:04 IST" duration-ms="129556">
+      <class name="RahulShettyAcademy.Tests.ErrorValidationTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:28:55 IST" name="launchApplication" finished-at="2026-12-15T21:29:27 IST" duration-ms="32360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="cuponErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:27 IST" name="cuponErrorValidation" data-provider="getDataForCuponErrorValidation" finished-at="2026-12-15T21:29:47 IST" duration-ms="20046" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@9b9a327]]>
+                <![CDATA[{password=Akshay@12345, invalidCuponCode=Ak55, email=akshay55@gmail.com, productName=ZARA COAT 3}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Cucumber.TestNGTestRunner@74f0ea28]" started-at="2026-12-15T19:21:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-15T19:21:24 IST" duration-ms="21067" status="PASS">
+        </test-method> <!-- cuponErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:47 IST" name="tearDown" finished-at="2026-12-15T21:29:50 IST" duration-ms="2445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:50 IST" name="launchApplication" finished-at="2026-12-15T21:29:55 IST" duration-ms="5730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:55 IST" name="loginErrorValidation" data-provider="getDataForLoginErrorValidation" finished-at="2026-12-15T21:29:56 IST" duration-ms="648" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["Positivee Test of Submitting the order"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Purchase the order from Ecommerce Website"]]>
+                <![CDATA[{invalidPassword=Akshay@123455, expectedErrorMessage=Incorrect email or password., invalidEmail=akshay555@gmail.com}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Cucumber.TestNGTestRunner@74f0ea28]" started-at="2026-12-15T19:21:24 IST" name="tearDownClass" finished-at="2026-12-15T19:21:24 IST" duration-ms="52" status="PASS">
+        </test-method> <!-- loginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:56 IST" name="tearDown" finished-at="2026-12-15T21:29:58 IST" duration-ms="2374" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDownClass -->
-      </class> <!-- Cucumber.TestNGTestRunner -->
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:29:58 IST" name="launchApplication" finished-at="2026-12-15T21:30:06 IST" duration-ms="7221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:06 IST" name="productErrorValidation" data-provider="getDataForProductErrorValidation" finished-at="2026-12-15T21:30:19 IST" duration-ms="13389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{actualProductName=ZARA COAT 3, password=Akshay@12345, email=akshay55@gmail.com, productName=ZARA COAT 33}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:19 IST" name="tearDown" finished-at="2026-12-15T21:30:21 IST" duration-ms="2395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:21 IST" name="launchApplication" finished-at="2026-12-15T21:30:29 IST" duration-ms="7751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:29 IST" name="productErrorValidation" data-provider="getDataForProductErrorValidation" finished-at="2026-12-15T21:30:40 IST" duration-ms="11336" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{actualProductName=ADIDAS ORIGINAL, password=Akshay@54321, email=akshay66@gmail.com, productName=ADIDAS ORIGINAL 12}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:40 IST" name="tearDown" finished-at="2026-12-15T21:30:43 IST" duration-ms="2502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:43 IST" name="launchApplication" finished-at="2026-12-15T21:30:49 IST" duration-ms="6515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation(java.util.HashMap)[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:30:49 IST" name="productErrorValidation" data-provider="getDataForProductErrorValidation" finished-at="2026-12-15T21:31:01 IST" duration-ms="11770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{actualProductName=IPHONE 13 PRO, password=Akshay@67890, email=akshay77@gmail.com, productName=IPHONE 14 PRO}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.ErrorValidationTest@478190fc]" started-at="2026-12-15T21:31:01 IST" name="tearDown" finished-at="2026-12-15T21:31:04 IST" duration-ms="2649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RahulShettyAcademy.Tests.ErrorValidationTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
