@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="7" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-13T19:50:53 IST" name="Suite" finished-at="2026-12-13T19:52:26 IST" duration-ms="93513">
+    <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:1, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" name="submitOrder" class="RahulShettyAcademy.Tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-12-13T19:50:53 IST" name="Submit Order Test" finished-at="2026-12-13T19:52:26 IST" duration-ms="92899">
+      <class name="RahulShettyAcademy.Tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:50:53 IST" name="launchApplication" finished-at="2026-12-13T19:51:03 IST" duration-ms="9628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:1, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:51:03 IST" name="submitOrder" data-provider="getData" finished-at="2026-12-13T19:51:16 IST" duration-ms="13518" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Akshay@12345, cvvNumber=1234, cardHolderName=Akshay, creditCardNumber=123456789012345, cuponCode=Ak55, orderConfirmationMessage=THANKYOU FOR THE ORDER., countryName=India, email=akshay55@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:51:17 IST" name="tearDown" finished-at="2026-12-13T19:51:19 IST" duration-ms="2553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:51:19 IST" name="launchApplication" finished-at="2026-12-13T19:51:43 IST" duration-ms="23916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:1, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:51:43 IST" name="submitOrder" data-provider="getData" finished-at="2026-12-13T19:51:56 IST" duration-ms="13085" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Akshay@54321, cvvNumber=1234, cardHolderName=Akshay, creditCardNumber=123456789012345, cuponCode=Ak66, orderConfirmationMessage=THANKYOU FOR THE ORDER., countryName=India, email=akshay66@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:51:57 IST" name="tearDown" finished-at="2026-12-13T19:52:01 IST" duration-ms="3955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:52:01 IST" name="launchApplication" finished-at="2026-12-13T19:52:08 IST" duration-ms="7237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:1, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:52:08 IST" name="submitOrder" data-provider="getData" finished-at="2026-12-13T19:52:22 IST" duration-ms="14664" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Akshay@67890, cvvNumber=1234, cardHolderName=Akshay, creditCardNumber=123456789012345, cuponCode=Ak77, orderConfirmationMessage=THANKYOU FOR THE ORDER., countryName=India, email=akshay77@gmail.com, productName=IPHONE 13 PRO}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyAcademy.Tests.SubmitOrderTest@46cdf8bd]" started-at="2026-12-13T19:52:23 IST" name="tearDown" finished-at="2026-12-13T19:52:26 IST" duration-ms="3020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RahulShettyAcademy.Tests.SubmitOrderTest -->
+    </test> <!-- Submit Order Test -->
+    <test started-at="2026-12-13T19:52:26 IST" name="Error Validation Test" finished-at="2026-12-13T19:52:26 IST" duration-ms="1">
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
