@@ -126,7 +126,7 @@ public class StandAloneTest {
 		String confirmMessage = driver.findElement(By.cssSelector(".hero-primary")).getText();
 		Assert.assertTrue(confirmMessage.equalsIgnoreCase("THANKYOU FOR THE ORDER."));
 		
-		//comment for CICD 1111
+		//comment for CICD 11111
 		
 		Thread.sleep(3000);
 		driver.close();
